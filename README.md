@@ -1,4 +1,5 @@
-<img width="1235" alt="RegHive showing HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion of a hive copy" src="images/reghive-currentversion.png" />
+<img width="1235" height="1047" alt="reghive-currentversion" src="https://github.com/user-attachments/assets/1388e9fe-8d83-48a9-bef7-b1828b24c506" />
+
 
 # RegHive
 
@@ -67,7 +68,8 @@ name, so transaction logs such as `.LOG1` or `.regtrans-ms` are left alone.
   - *n unreadable entries skipped* – damaged parts are left out, everything
     else is shown. (0.1 gave up at the first damaged spot.)
 
-<img width="1306" alt="RegHive showing SYSTEM\MountedDevices" src="images/reghive-mounteddevices.png" />
+<img width="1306" height="1047" alt="reghive-mounteddevices" src="https://github.com/user-attachments/assets/40b66cc5-914b-400b-8f0c-67c0e10607ca" />
+
 
 *`SYSTEM\MountedDevices`: USB stick and DVD drive appear as readable text (hint *Text*), the disks `C:` and `E:` as hex. Regedit shows all of them as hex.*
 
